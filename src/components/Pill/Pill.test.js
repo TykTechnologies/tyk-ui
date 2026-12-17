@@ -25,6 +25,7 @@ describe('Pill', () => {
   const cssClasses = {
     pill: 'tyk-pill',
     square: 'tyk-pill--square',
+    sm: 'tyk-pill--sm',
     theme: {
       default: 'tyk-pill--default',
       primary: 'tyk-pill--primary',
@@ -79,6 +80,16 @@ describe('Pill', () => {
         .and('have.class', themeClass)
         .and('have.class', cssClasses.square);
     });
+  });
+
+  it('should render a smaller pill with the sm theme', () => {
+    cy.mount(<Component theme="primary-outline sm" />)
+      .get(selectors.pill)
+      .should('have.class', cssClasses.outline.primary)
+      .and('have.class', cssClasses.sm)
+      .and('have.css', 'font-size', '11px')
+      .and('have.css', 'padding-top', '2px')
+      .and('have.css', 'padding-left', '8px');
   });
 
   it('should render with outline square theme classes', () => {

@@ -89,3 +89,45 @@ import Button from '../Button';
   </div>
 </>
 ```
+
+Add `sm` to the theme for a smaller pill. It works with every colour, outline and `square`.
+
+```js
+import Button from '../Button';
+<>
+  <div>
+    <Pill theme="secondary sm">
+      Default
+    </Pill>
+    <Pill theme="primary sm">
+      Managed by SSO
+    </Pill>
+    <Pill theme="success sm">
+      Active
+    </Pill>
+    <Pill theme="danger sm">
+      <span>Removed</span><Button noStyle={true} iconOnly={true} iconType="xmark" size="fit" type="button" />
+    </Pill>
+    <Pill theme="warning sm">
+      Legacy
+    </Pill>
+    <Pill theme="info sm">
+      This workspace
+    </Pill>
+  </div>
+  <div>
+    <Pill theme="secondary-outline sm">
+      Default
+    </Pill>
+    <Pill theme="primary-outline sm">
+      Managed by SSO
+    </Pill>
+    <Pill theme="success-outline sm square">
+      Active
+    </Pill>
+    <Pill theme="danger-outline sm square">
+      Removed
+    </Pill>
+  </div>
+</>
+```
