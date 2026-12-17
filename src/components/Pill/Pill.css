@@ -38,6 +38,22 @@
   border-radius: 8px;
 }
 
+.tyk-pill--sm {
+  font-family: var(--font-family-semi-bold);
+  font-size: 11px;
+  padding-block: 2px;
+  padding-inline: 8px;
+
+  i {
+    font-size: 11px;
+  }
+
+  button + span,
+  span + button {
+    margin-inline-start: var(--spacing-xs);
+  }
+}
+
 .tyk-pill--secondary {
   background-color: var(--color-secondary-light);
   color: var(--color-text-base);
